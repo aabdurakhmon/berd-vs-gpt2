@@ -1,0 +1,10 @@
+{
+  "model": "gpt2",
+  "params_million": 124.5,
+  "epochs": 8,
+  "learning_rate": 5e-05,
+  "train_minutes": 13.1,
+  "test_accuracy": 0.9256,
+  "test_macro_f1": 0.9258,
+  "ms_per_request": 7.3
+}

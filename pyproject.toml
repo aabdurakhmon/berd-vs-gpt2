@@ -1,0 +1,26 @@
+[project]
+name = "nlp"
+version = "0.1.0"
+description = "BERT vs. GPT for Intent Detection on Banking77"
+requires-python = ">=3.13"
+dependencies = [
+    "accelerate>=1.16.0",
+    "gradio>=6.33.0",
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "openai>=3.66.0",
+    "pandas>=3.1.1",
+    "pandas-stubs~=3.1.1",
+    "python-dotenv>=1.2.4",
+    "scikit-learn>=1.9.1",
+    "seaborn>=0.13.2",
+    "torch>=2.15.0",
+    "transformers>=5.26.0",
+    "wordcloud>=1.9.6",
+]
+
+[dependency-groups]
+dev = [
+    "jupyter>=1.1.1",
+]

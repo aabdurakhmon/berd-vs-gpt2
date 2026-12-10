@@ -1,0 +1,101 @@
+text,category,predicted,seconds,correct,valid_label
+How do I link this new card?,card_linking,card_linking,1.226203203201294,True,True
+How do I retrieve my card from the machine?,card_swallowed,card_swallowed,0.6668689250946045,True,True
+I want to know where the funds come from.,verify_source_of_funds,verify_source_of_funds,1.1366279125213623,True,True
+"I just activated auto top-up, but it is not letting me enable it. Why not?",automatic_top_up,automatic_top_up,1.183467149734497,True,True
+Why did I have to pay extra because I paid with card?,card_payment_fee_charged,card_payment_fee_charged,1.7409758567810059,True,True
+How can I fix a problem where contactless isn't working?,contactless_not_working,contactless_not_working,1.0723741054534912,True,True
+I took out a foreign currency and the exchange rate is wrong.,wrong_exchange_rate_for_cash_withdrawal,wrong_exchange_rate_for_cash_withdrawal,1.0264570713043213,True,True
+Will it automatically top-up money if there isn't a lot left?,automatic_top_up,automatic_top_up,1.0276663303375244,True,True
+"I see my top-up was canceled, but why?",top_up_reverted,top_up_reverted,1.1515979766845703,True,True
+I lost my phone!,lost_or_stolen_phone,lost_or_stolen_phone,1.0051729679107666,True,True
+Can I add money with Apple Pay?,apple_pay_or_google_pay,apple_pay_or_google_pay,1.1577937602996826,True,True
+"$1 extra has been charged on my statement, why is that?",extra_charge_on_statement,extra_charge_on_statement,1.6048667430877686,True,True
+How do I get my top-up verification code?,verify_top_up,verify_top_up,1.0438952445983887,True,True
+Where do my funds come from?,verify_source_of_funds,verify_source_of_funds,1.4759700298309326,True,True
+How can I fix a problem where my virtual card is rejected?,virtual_card_not_working,virtual_card_not_working,1.1882858276367188,True,True
+"There is an incoming payment into my account, but it is deactivated. Will they still be processed?",fiat_currency_support,receiving_money,2.4508278369903564,False,True
+What fiat currencies are supported for holding and exchange?,fiat_currency_support,fiat_currency_support,1.2194247245788574,True,True
+Is there an age minimum?,age_limit,age_limit,0.7569980621337891,True,True
+"I am traveling to Germany, Will I be able to use my card there?",card_acceptance,country_support,0.9871718883514404,False,True
+I would like to know why I was charged twice for my purchase.,transaction_charged_twice,transaction_charged_twice,1.3153882026672363,True,True
+"Hi, I have been overcharged for my payment last Saturday. I guess exchange rate was wrong.",card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,1.362372875213623,True,True
+What do you charge for physical cards?,order_physical_card,get_physical_card,2.249708890914917,False,True
+Can I change my information?,edit_personal_details,edit_personal_details,1.0161051750183105,True,True
+Help!  I can't find my card.,lost_or_stolen_card,lost_or_stolen_card,0.8074300289154053,True,True
+How would I use my money in a different country?,exchange_via_app,exchange_rate,2.1747798919677734,False,True
+"I sent out money, but was charged extra for transferring. Why?",transfer_fee_charged,transfer_fee_charged,1.6610641479492188,True,True
+What type of ATMs accept this card?,atm_support,atm_support,0.6487047672271729,True,True
+places i can use the card,card_acceptance,card_acceptance,0.9800877571105957,True,True
+"Can you help me with a weird charge?  It's a pound charge that never goes away from the statement view on the app I'm using.  It's not described as anything but ""Pending"", and that status has never changed during the last two days.",extra_charge_on_statement,pending_card_payment,1.398298978805542,False,True
+I am experiencing difficulty providing my identity.,unable_to_verify_identity,unable_to_verify_identity,1.013758897781372,True,True
+"If I feel someone has my card information, can I get a new card?",compromised_card,compromised_card,1.1935298442840576,True,True
+How long will it take to arrive?,card_delivery_estimate,card_delivery_estimate,0.9829230308532715,True,True
+I wasn't applied the correct exchange rate for an item I bought,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,1.1637849807739258,True,True
+Are there any fees for adding money with an international card?,top_up_by_card_charge,top_up_by_card_charge,1.25233793258667,True,True
+I couldn't get cash at the atm,declined_cash_withdrawal,declined_cash_withdrawal,1.0015819072723389,True,True
+"I want to add money but don't know what currencies you accept, can you tell me?",supported_cards_and_currencies,fiat_currency_support,1.1284980773925781,False,True
+I understand that this is extremely late. After going over my transactions for the last couple of months I noticed a large charge that I'm sure I did not make. Is there anyway I can still dispute this?,direct_debit_payment_not_recognised,card_payment_not_recognised,1.3098618984222412,False,True
+I am awaiting my refund,Refund_not_showing_up,Refund_not_showing_up,1.003783941268921,True,True
+"My top up hasn't worked, it's been stuck in pending for the last couple hours",pending_top_up,pending_top_up,0.9635801315307617,True,True
+Where are cards delivered to?,order_physical_card,card_delivery_estimate,3.6611151695251465,False,True
+What will I be charged for a physical card?,order_physical_card,get_physical_card,1.6501388549804688,False,True
+Which fiat currencies do you support?,fiat_currency_support,fiat_currency_support,1.0947210788726807,True,True
+The balance on my account wasn't updated after I made a depost.,balance_not_updated_after_cheque_or_cash_deposit,balance_not_updated_after_cheque_or_cash_deposit,1.7620899677276611,True,True
+Has someone accessed my card there are payments I did not make that are showing up on the app.,card_payment_not_recognised,card_payment_not_recognised,1.281299114227295,True,True
+Can I change the amount I made on a payment that I made to the payment is correct.,cancel_transfer,request_refund,2.3980798721313477,False,True
+My top-up has been cancelled.,top_up_reverted,top_up_reverted,0.8070211410522461,True,True
+How do I use the app if I don't have my phone with me?,lost_or_stolen_phone,lost_or_stolen_phone,2.0159411430358887,True,True
+The exchange rates are?,exchange_rate,exchange_rate,0.9373331069946289,True,True
+HOw do I get my card back after the ATM has pulled it in?,card_swallowed,card_swallowed,0.9215419292449951,True,True
+I'm unable to use contactless payments for purchases.,contactless_not_working,contactless_not_working,1.037642002105713,True,True
+I have been charged twice,transaction_charged_twice,transaction_charged_twice,1.0795252323150635,True,True
+Top up on my Google Pay isn't working.,apple_pay_or_google_pay,apple_pay_or_google_pay,0.8913671970367432,True,True
+What extra charges are there?,transfer_fee_charged,extra_charge_on_statement,2.3589580059051514,False,True
+Do you know the closest ATM?,atm_support,atm_support,0.7424380779266357,True,True
+What kind of currency can I hold money in?,fiat_currency_support,fiat_currency_support,1.380443811416626,True,True
+What is the limit to disposable cards you can have?,disposable_card_limits,disposable_card_limits,1.0388550758361816,True,True
+Can I link an existing card?,card_linking,card_linking,0.9321138858795166,True,True
+What is the activation process on my new card?,activate_my_card,activate_my_card,0.9087538719177246,True,True
+I bought an item and noticed the exchange rate was not correct.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,1.163661241531372,True,True
+Is there a way to transfer funds directly from my card?,topping_up_by_card,transfer_into_account,8.878445863723755,False,True
+How can I top up with Google Pay?,apple_pay_or_google_pay,apple_pay_or_google_pay,1.1575202941894531,True,True
+I purchased an item and the exchange rate I was given was incorrect.,card_payment_wrong_exchange_rate,card_payment_wrong_exchange_rate,1.181701898574829,True,True
+Are you able to explain the restrictions of the disposable cards?,disposable_card_limits,disposable_card_limits,1.0613648891448975,True,True
+How do I make an exchange from one currency to another?,exchange_via_app,exchange_via_app,1.061471939086914,True,True
+How can I process a refund for something I purchased?,request_refund,request_refund,1.0065069198608398,True,True
+Why was I charged multiple times for the same thing?,transaction_charged_twice,transaction_charged_twice,1.5522880554199219,True,True
+can you tell me what cards and currencies you take?,supported_cards_and_currencies,supported_cards_and_currencies,1.461292028427124,True,True
+"I was out today looking forward to pay with my new card, turns out the payment just kept getting declined. This is really sad, what's going on?",declined_card_payment,declined_card_payment,1.0448808670043945,True,True
+I would like to make a transfer. How much does it cost?,top_up_by_bank_transfer_charge,transfer_fee_charged,1.1098270416259766,False,True
+What do I need to do to transfer my paycheck to my account?,receiving_money,receiving_money,1.6875886917114258,True,True
+"Please, activate my card",activate_my_card,activate_my_card,0.8765530586242676,True,True
+How many days does it take until funds are in my account?,transfer_timing,transfer_timing,0.9465670585632324,True,True
+How do I link a card that I already have?,card_linking,card_linking,0.7805120944976807,True,True
+What is the base amount for cross-currency exchanges?,exchange_charge,exchange_rate,1.2362029552459717,False,True
+They declined my card payment.,declined_card_payment,declined_card_payment,1.1718230247497559,True,True
+Can you tell me if my pop-up went through?,top_up_failed,pending_top_up,2.561413049697876,False,True
+There's a refund missing from my statement,Refund_not_showing_up,Refund_not_showing_up,0.77777099609375,True,True
+Where are the locations of ATMs that accept this card?,atm_support,atm_support,0.6832647323608398,True,True
+"When considering currency holdings and exchanges, what fiat currencies are supported?",fiat_currency_support,fiat_currency_support,1.544306755065918,True,True
+Why hasn't my transfer been made?,failed_transfer,pending_transfer,2.069688081741333,False,True
+I need my card quickly,card_delivery_estimate,card_delivery_estimate,0.8854248523712158,True,True
+How can I speed up a transfer?  Mine is pending.,pending_transfer,pending_transfer,0.8241817951202393,True,True
+I had a duplicate card and got charged twice. How do I resolve this?,transaction_charged_twice,transaction_charged_twice,1.0192811489105225,True,True
+Do you accept other currencies besides US Dollars?,supported_cards_and_currencies,fiat_currency_support,0.959104061126709,False,True
+I am seeing in the App a some cash withdrawal that its not mine,cash_withdrawal_not_recognised,cash_withdrawal_not_recognised,0.9654731750488281,True,True
+I want to change my personal details.,edit_personal_details,edit_personal_details,1.0297620296478271,True,True
+What is the best way to exchange currency between USD and GBP using your app?,exchange_via_app,exchange_via_app,1.394718885421753,True,True
+The app reverted what I topped up.,top_up_reverted,top_up_reverted,1.0712099075317383,True,True
+What is the process for using my credit card to transfer money?,topping_up_by_card,transfer_into_account,4.068714141845703,False,True
+Why did I only get $20 when I tried to get $100,wrong_amount_of_cash_received,wrong_amount_of_cash_received,1.0844831466674805,True,True
+I tried to withdraw money but I was declined!,declined_cash_withdrawal,declined_cash_withdrawal,0.8581888675689697,True,True
+I have exceeded the number of times I can try my PIN,pin_blocked,pin_blocked,0.7013871669769287,True,True
+"I thought cash withdrawals were free? Why have I been charged a fee? Also, how much is this fee?",cash_withdrawal_charge,cash_withdrawal_charge,1.2813339233398438,True,True
+Where do you support?,country_support,country_support,1.120643138885498,True,True
+Is PIN delivered separately?,get_physical_card,change_pin,2.8333280086517334,False,True
+I made a transaction this morning and would like to revert it.,cancel_transfer,reverted_card_payment?,1.3167669773101807,False,True
+"I noticed an extra $1 charge on my statement, can you tell me why that is?",extra_charge_on_statement,extra_charge_on_statement,1.1076381206512451,True,True
+Why was I chaged twice for the same thing?,transaction_charged_twice,transaction_charged_twice,1.1999690532684326,True,True
+"When I submit a transfer, it is being declined.  The information I put in has been reviewed.",declined_transfer,declined_transfer,0.8603100776672363,True,True
+How do I do an international transfer?,transfer_into_account,transfer_timing,4.700015068054199,False,True

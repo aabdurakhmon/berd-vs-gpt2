@@ -1,0 +1,10 @@
+{
+  "model": "bert-base-uncased",
+  "params_million": 109.5,
+  "epochs": 8,
+  "learning_rate": 5e-05,
+  "train_minutes": 12.9,
+  "test_accuracy": 0.9331,
+  "test_macro_f1": 0.9333,
+  "ms_per_request": 10.8
+}
