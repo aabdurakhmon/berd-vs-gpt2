@@ -1,11 +1,11 @@
 model,text,category,predicted,verdict
-BERT,"There is an incoming payment into my account, but it is deactivated. Will they still be processed?",fiat_currency_support,pending_card_payment,0
-BERT,"Hi, I don't think your exchange rate is right. I need you to check the official interbank exchange please.",card_payment_wrong_exchange_rate,exchange_rate,0
-BERT,"I will need to get a new card soon, how do I order?",card_about_to_expire,order_physical_card,0
-BERT,Am I allowed to use any card to make a payment?,visa_or_mastercard,card_acceptance,?
-BERT,There are some payments with my card that I don't know where they are coming from. Just checked today and it's been since a couple days as well! What to I do? Can I revert this retrospectively? My card needs to be frozen immediately as well!,card_payment_not_recognised,reverted_card_payment?,0
-BERT,I think my child used my card while I wasn't home.,compromised_card,lost_or_stolen_phone,0
-BERT,Why would my topup not go through?,top_up_failed,top_up_reverted,0
+BERT,"There is an incoming payment into my account, but it is deactivated. Will they still be processed?",fiat_currency_support,pending_card_payment,
+BERT,"Hi, I don't think your exchange rate is right. I need you to check the official interbank exchange please.",card_payment_wrong_exchange_rate,exchange_rate,
+BERT,"I will need to get a new card soon, how do I order?",card_about_to_expire,order_physical_card,
+BERT,Am I allowed to use any card to make a payment?,visa_or_mastercard,card_acceptance,
+BERT,There are some payments with my card that I don't know where they are coming from. Just checked today and it's been since a couple days as well! What to I do? Can I revert this retrospectively? My card needs to be frozen immediately as well!,card_payment_not_recognised,reverted_card_payment?,
+BERT,I think my child used my card while I wasn't home.,compromised_card,lost_or_stolen_phone,
+BERT,Why would my topup not go through?,top_up_failed,top_up_reverted,
 BERT,how come i can't find anywhere to load using cash,top_up_by_cash_or_cheque,cash_withdrawal_charge,
 BERT,"Why did I get charged for something I bought online? Even though it was international, I thought it would be covered.",transfer_fee_charged,card_payment_wrong_exchange_rate,
 BERT,"I really need money from my card today, but my card is getting declined. Please help!!",top_up_failed,declined_cash_withdrawal,
